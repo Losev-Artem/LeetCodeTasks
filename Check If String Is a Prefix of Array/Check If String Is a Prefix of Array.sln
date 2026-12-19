@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36212.18 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Check If String Is a Prefix of Array", "Check If String Is a Prefix of Array\Check If String Is a Prefix of Array.csproj", "{ED81B0CE-A6C5-4D31-971B-6C531573146E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{ED81B0CE-A6C5-4D31-971B-6C531573146E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ED81B0CE-A6C5-4D31-971B-6C531573146E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ED81B0CE-A6C5-4D31-971B-6C531573146E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ED81B0CE-A6C5-4D31-971B-6C531573146E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {547B7FEB-6544-47EF-908D-5993784E0BE4}
+	EndGlobalSection
+EndGlobal
